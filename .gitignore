@@ -1,0 +1,7 @@
+google_config.php
+email_config.php
+
+.vscode/
+.idea/
+.DS_Store
+*.log

@@ -1,0 +1,39 @@
+Cars Examples:
+
+Car 1 – BMW Silver
+
+Make: BMW
+
+Model: 3 Series Coupe (E46)
+
+Year: 2003
+
+Price (€): 14500
+
+Mileage (km): 142000
+
+Fuel type: Petrol
+
+Transmission: Manual
+
+Description:
+BMW 3 Series E46 coupe finished in silver with deep-dish alloy wheels and lowered suspension. Well-presented example of a classic German coupe, ideal for enthusiasts looking for a stylish daily or show car.
+
+Car 2 – Mazda Blue
+
+Make: Mazda
+
+Model: RX-7 (FD3S)
+
+Year: 1998
+
+Price (€): 42000
+
+Mileage (km): 98000
+
+Fuel type: Petrol (rotary engine)
+
+Transmission: Manual
+
+Description:
+Mazda RX-7 FD finished in blue with pop-up headlights and aftermarket alloy wheels. Iconic Japanese rotary sports car, carefully maintained and modified for spirited driving while keeping the classic RX-7 character.
